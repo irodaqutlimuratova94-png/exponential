@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+.section_aricle{
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    justify-content: center;
+    width: 800px;
+}
+.section_img{
+    width: 500px;
+    height: 250px;
+    object-fit: cover;
+}
+.section_houston{
+    font-size: 30px;
+    font-weight: 600;
+}
+.section_small{
+    font-size: 20px;
+    font-weight: 400;
+}
+.section_div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+}
+@media screen and (max-width:830px) {
+    .section_img{
+        width: 350px;
+        height: 200px;
+    }
+    .section_aricle{
+        gap: 50px;
+        width: 700px;
+    }
+    .section_houston{
+        font-size: 25px;
+    }
+    .section_small{
+        font-size: 18px;
+    }
+    .section_div{
+        width: 250px;
+    }
+}
+@media screen and (max-width:700px) {
+    .section_img{
+        width: 300px;
+        height: 180px;
+    }
+    .section_aricle{
+        gap: 30px;
+        width: 500px;
+    }
+    .section_houston{
+        font-size: 23px;
+    }
+    .section_small{
+        font-size: 16px;
+    }
+    .section_div{
+        width: 200px;
+    }
+}
+@media screen and (max-width:530px) {
+    .section_img{
+        width: 300px;
+        height: 180px;
+    }
+    .section_aricle{
+       flex-direction: column;
+    }
+    .section_div{
+        width: 300px;
+    }
+    .section{
+        gap: 50px;
+    }
+}
